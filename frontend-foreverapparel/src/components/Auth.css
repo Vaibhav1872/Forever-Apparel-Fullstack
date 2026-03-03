@@ -1,0 +1,90 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 20px;
+}
+
+.auth-card {
+  background: #111;
+  border: 1px solid #222;
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  border-radius: 4px;
+}
+
+.auth-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.auth-toggle button {
+  background: transparent;
+  color: #666;
+  border: none;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 10px;
+}
+
+.auth-toggle button.active {
+  color: #fff;
+  border-bottom: 2px solid #fff;
+}
+
+.auth-title {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 30px;
+  font-weight: 300;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-input {
+  background: #000;
+  border: 1px solid #333;
+  padding: 15px;
+  color: #fff;
+  font-family: inherit;
+  outline: none;
+}
+
+.auth-input:focus {
+  border-color: #666;
+}
+
+.auth-submit-btn {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 15px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 10px;
+}
+
+.auth-switch-text {
+  margin-top: 20px;
+  text-align: center;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.auth-switch-text span {
+  color: #fff;
+  cursor: pointer;
+  text-decoration: underline;
+}

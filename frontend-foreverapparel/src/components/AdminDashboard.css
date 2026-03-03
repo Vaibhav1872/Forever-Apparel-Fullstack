@@ -1,0 +1,163 @@
+.admin-page {
+    padding: 100px 8% 50px;
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+}
+
+.admin-page h1 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #1a1a1a;
+    padding-bottom: 20px;
+}
+
+/* Grid Layout for Dashboard Cards */
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.admin-card {
+    background: #0a0a0a;
+    padding: 30px;
+    border: 1px solid #1a1a1a;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.admin-card:hover {
+    border-color: #333;
+}
+
+.admin-card h3 {
+    font-size: 1.2rem;
+    color: #888;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Scrollable Boxes for Heavy Data */
+.scroll-box, .scroll-box-large {
+    overflow-y: auto;
+    padding-right: 10px;
+    border-radius: 4px;
+    background: #050505;
+}
+
+.scroll-box { height: 350px; }
+.scroll-box-large { height: 450px; }
+
+/* Custom Scrollbar Styling */
+.scroll-box::-webkit-scrollbar { width: 5px; }
+.scroll-box::-webkit-scrollbar-thumb { background: #222; border-radius: 10px; }
+
+/* Form Styling within Admin Card */
+.admin-form input, .admin-form textarea {
+    width: 100%;
+    background: #111;
+    border: 1px solid #222;
+    color: #fff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.admin-form textarea { height: 100px; resize: none; }
+
+.admin-btn.add {
+    width: 100%;
+    background-color: #00ff88;
+    color: #000;
+    padding: 18px;
+    border: none;
+    font-weight: 800;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.admin-btn.add:hover { background-color: #00cc6e; }
+
+/* List Item Styling (Users & Products) */
+.admin-list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #111;
+}
+
+.admin-thumb {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-right: 15px;
+}
+
+.item-preview { display: flex; align-items: center; }
+
+/* Role & Status Badges */
+.role-tag {
+    font-size: 0.7rem;
+    padding: 4px 8px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.role-tag.admin { background: rgba(255, 77, 77, 0.1); color: #ff4d4d; }
+.role-tag.user { background: rgba(0, 212, 255, 0.1); color: #00d4ff; }
+
+/* Order Card Styling */
+.admin-order-card {
+    padding: 20px;
+    background: #0c0c0c;
+    border: 1px solid #111;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.order-main-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.order-items-mini {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px;
+    background: #050505;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.mini-item { display: flex; align-items: center; gap: 10px; font-size: 0.85rem; }
+.order-address { font-size: 0.8rem; color: #555; }
+
+/* Delete Button */
+.del-btn {
+    background: transparent;
+    border: 1px solid #ff4d4d;
+    color: #ff4d4d;
+    padding: 6px 12px;
+    font-size: 0.7rem;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.del-btn:hover { background: #ff4d4d; color: #fff; }
+
+/* Mobile View */
+@media (max-width: 1100px) {
+    .admin-grid { grid-template-columns: 1fr; }
+}

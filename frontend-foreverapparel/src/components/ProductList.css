@@ -1,0 +1,103 @@
+.catalog-container {
+  padding: 60px 5%;
+  background-color: #0a0a0a;
+}
+
+.catalog-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  letter-spacing: 5px;
+  font-weight: 300;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Grid Layout */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* Card Styling */
+.product-card {
+  background: transparent;
+  border: 1px solid #1a1a1a;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  border-color: #444;
+  transform: translateY(-5px);
+}
+
+.product-image-wrapper {
+  width: 100%;
+  height: 380px;
+  overflow: hidden;
+  background-color: #111;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* This is vital: it prevents image stretching */
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.05); /* Subtle zoom effect */
+}
+
+.product-info {
+  padding: 20px 10px;
+  text-align: left;
+}
+
+.product-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.product-category {
+  color: #555;
+  font-size: 0.8rem;
+  margin: 5px 0 12px 0;
+}
+
+.product-price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* High-Contrast Button */
+.add-to-cart-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  font-weight: 800;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #cccccc;
+}
